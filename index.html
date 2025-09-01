@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <!-- Left: logo + site name -->
+        <div class="nav-left">
+            <img src="images/logo.png" alt="Logo" class="logo">
+            <span class="site-name">TravelDream</span>
+        </div>
+
+        <!-- Center: page links -->
+        <div class="nav-center">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- Right: search bar + dynamic card -->
+        <div class="nav-right">
+            <form class="search-container">
+                <img src="images/magnify.png" alt="Search" class="search-icon">
+                <input type="text" id="search-box" placeholder="Search">
+                <button type="submit">Search</button>
+                <button type="button" id="clear-btn">Clear</button>
+            </form>
+
+            <!-- Dynamic Destination Card -->
+            <div class="destination-card" id="destination-card" style="display:none;">
+                <img id="destination-img" src="" alt="Destination">
+                <div class="destination-info">
+                    <h3 id="destination-name"></h3>
+                    <p id="destination-desc"></p>
+                    <button>Visit</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <div class="hero-text">
+        <div class="heading-container">
+            <h1>Explore<br>Dream<br>Destination</h1>
+        </div>
+        <div class="paragraph-container">
+            <p>
+                Discover amazing places and plan your dream adventure with our top travel recommendations.
+                Whether you love exploring bustling cities, relaxing on serene beaches, hiking through majestic
+                mountains, or uncovering hidden gems, we provide tips and guides for every traveler.
+            </p>
+        </div>
+        <div class="hero-button">
+            <button>Book Now</button>
+        </div>
+    </div>
+
+    <!-- Social Media Icons -->
+    <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook" /></a>
+        <a href="https://www.twitter.com" target="_blank"><img src="images/twitter.png" alt="Twitter" /></a>
+        <a href="https://www.instagram.com" target="_blank"><img src="images/instagram.png" alt="Instagram" /></a>
+        <a href="https://www.youtube.com" target="_blank"><img src="images/youtube.png" alt="Youtube" /></a>
+    </div>
+
+    <!-- Load JS at the end -->
+    <script src="travel_recommendation.js"></script>
+</body>
+
+</html>

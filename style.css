@@ -1,0 +1,406 @@
+/* /* /* =======================
+   GENERAL STYLES
+======================= */
+
+/* Make HTML and body fill entire viewport */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body background with gradient + image */
+body {
+    height: 100vh;
+    background: linear-gradient(to right, rgba(21, 73, 88, 0.865), rgba(145, 142, 142, 0.277)),
+        url('images/travel_bg.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+nav {
+    background-color: rgba(0, 0, 0, 0.35);
+    padding: 10px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Left side: logo + site name */
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+.nav-left .logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.nav-left .site-name {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Center links */
+.nav-center {
+    display: flex;
+    gap: 25px;
+    flex: 1;
+    justify-content: center;
+}
+
+.nav-center a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-center a:hover {
+    color: rgb(21, 73, 88);
+}
+
+/* Right: search bar */
+.nav-right form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-right input[type="text"] {
+    padding: 5px 10px;
+    border-radius: 25px;
+    border: none;
+    width: 120px;
+}
+
+.nav-right button {
+    padding: 5px 10px;
+    border-radius: 25px;
+    border: none;
+    background-color: #6c7b95;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-right button:hover {
+    background-color: #556080;
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* =======================
+   SOCIAL ICONS
+======================= */
+.social-icons {
+    position: fixed;
+    top: 70%;
+    left: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    z-index: 1000;
+}
+
+.social-icons a img {
+    width: 25px;
+    height: 25px;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+}
+
+/* =======================
+   HERO SECTION
+======================= */
+.hero-text {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.heading-container {
+    padding: 20px;
+    text-align: left;
+}
+
+.heading-container h1 {
+    margin: 0;
+    font-size: 6rem;
+    color: white;
+    line-height: 1.2;
+}
+
+.hero-text .paragraph-container {
+    background-color: rgba(0, 0, 0, 0.281);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.hero-text .paragraph-container p {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: white;
+}
+
+.hero-button button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    background-color: #00bfff36;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.hero-button button:hover {
+    background-color: #009acdab;
+    transform: scale(1.05);
+}
+
+/* =======================
+   ABOUT PAGE
+======================= */
+.page-content,
+.company-location-section {
+    width: 70%;
+    max-width: 1000px;
+    margin: 0 auto 150px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 5px;
+}
+
+.page-content h1 {
+    color: white;
+    font-size: 6rem;
+    margin: 120px 0 40px 0;
+    /* pushed down for navbar */
+}
+
+.page-content p {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+/* Team section */
+.team-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 5%;
+    flex-wrap: wrap;
+    margin-bottom: 150px;
+}
+
+.team-section h2 {
+    flex: 1;
+    font-size: 4rem;
+    color: white;
+    margin: 0;
+    text-align: left;
+    border-bottom: 2px solid rgb(1, 18, 18);
+    padding-bottom: 10px;
+}
+
+.team-card {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.team-name {
+    color: white;
+    padding: 10px 15px;
+    border-radius: 25px;
+    margin: 0;
+}
+
+.team-title {
+    background-color: rgb(8, 63, 63);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 25px;
+    margin: 0;
+}
+
+.team-title:hover {
+    background-color: rgba(12, 12, 16, 0.116);
+}
+
+/* Company & location section */
+.company-location-section {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px 5%;
+    background-color: rgba(12, 12, 16, 0.12);
+    border-radius: 10px;
+}
+
+.company-location-section h2 {
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.company-location-section p {
+    background-color: rgba(18, 17, 17, 0);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    line-height: 1.5;
+}
+
+.location-images {
+    display: flex;
+    gap: 20px;
+}
+
+.location-images img {
+    width: 50%;
+    border-radius: 5px;
+}
+
+/* =======================
+   CONTACT PAGE
+======================= */
+.contact-section {
+    background-color: rgba(57, 63, 81, 0.26);
+    border-radius: 10px;
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px;
+    width: 70%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-text {
+    flex: 1;
+    color: white;
+}
+
+.contact-text h2 {
+    font-size: 5rem;
+    margin-bottom: 15px;
+}
+
+.contact-text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.contact-form {
+    background: transparent;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    width: 100%;
+    font-size: 0.9rem;
+}
+
+.contact-form textarea {
+    min-height: 80px;
+}
+
+.contact-form button {
+    background-color: rgba(21, 73, 88, 0.46);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: rgb(21, 73, 88);
+}
+
+
+
+
+
+
+
+
+
+
+/* DESTINATION CARDS */
+
+.destination-card {
+    display: none;
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.destination-info {
+    padding: 10px;
+}
+
+.destination-card.show {
+    display: block;
+}
